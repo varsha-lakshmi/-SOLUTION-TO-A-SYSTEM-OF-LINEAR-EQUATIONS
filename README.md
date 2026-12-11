@@ -14,8 +14,21 @@ Using the np.linalg.solve(), we can find the solutions.
 ### Step 4: 
 End the program
 ## Program:
+```
 
-<img width="1897" height="972" alt="Screenshot 2026-11-04 102514" src="https://github.com/user-attachments/assets/d032b132-c668-4b31-8e43-1550b62a7ab0" />
+#Program to find the solution for the given linear equations.
+#Developed by: VARSHA S
+#RegisterNumber: 212225040482
+
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+A=[[5,-3,-10],[2,2,-3],[-3,-1,5]]
+B=np.array([-9,4,-1])
+C=np.linalg.solve(A,B)
+print(C)
+
+```
 
 
 ## Output:
